@@ -1,2 +1,2 @@
 # Unity3D-Game-Project
-Solo Unity3D coursework project built in C#.
+Solo Unity3D project built in C#.
